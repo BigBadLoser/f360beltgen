@@ -1,0 +1,14 @@
+{
+	"autodeskProduct": "Fusion",
+	"type": "addin",
+	"id": "ce4dcfaf-0120-4725-ac4d-655e7e000e81",
+	"author": "",
+	"description": {
+		"": "Generate GT2 (and other) timing belts along a sketch path."
+	},
+	"version": "0.1.0",
+	"runOnStartup": true,
+	"supportedOS": "windows|mac",
+	"editEnabled": true,
+	"iconFilename": "resources/BeltOnPath/32x32.png"
+}
